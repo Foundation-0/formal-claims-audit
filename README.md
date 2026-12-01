@@ -136,6 +136,7 @@ The lead is to be named, and a person signs for every result.
 | [`notes/scouting-2026-10-19.md`](notes/scouting-2026-10-19.md) | the research so far, with every source |
 | [`notes/reports/`](notes/reports/README.md) | the complete scouting reports, kept as written, and the fact-check |
 | [`verdicts/README.md`](verdicts/README.md) | the format of a verdict file |
+| [`packages/boltzmann-lumpability-metashield/`](packages/boltzmann-lumpability-metashield/VERIFICATION_RECEIPT.md) | a pure-`Init` Lean 4.36.0 package (212 theorems, axioms within `[propext, Quot.sound]`): exact Boltzmann two-block Markov lumpability, polymatroid fibring, and formal axiom-firewall certificates, with an exact-rational Python cross-check and test suite. MIT, under its own `LICENSE`. It is a formal package, not an audit verdict |
 | [`.github/`](.github/) | the pull request template and the task form |
 
 ## Licence

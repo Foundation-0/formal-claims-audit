@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: MIT
+name = "BoltzmannLumpabilityMetaShield"
+version = "0.1.0"
+defaultTargets = ["RatQ", "BoltzmannLumpability", "HarderNarasimhanPolygon", "MetaObserverShield", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "RatQ"
+
+[[lean_lib]]
+name = "BoltzmannLumpability"
+
+[[lean_lib]]
+name = "HarderNarasimhanPolygon"
+
+[[lean_lib]]
+name = "MetaObserverShield"
+
+[[lean_lib]]
+name = "VerifyAxioms"
