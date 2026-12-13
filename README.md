@@ -115,7 +115,9 @@ With no argument, it always checks this repository's `verdicts/`, regardless of 
 An empty verdict directory fails: the checker exits with status 1 and prints
 `FAIL: no verdict files (*.json) found in` the directory (see `scripts/check_verdicts.py`).
 The test fixtures are fictional examples,
-not research results. GitHub Actions runs both commands on every push and pull request.
+not research results. GitHub Actions checks `tests/fixtures`, checks `verdicts/` once verdict JSON files are present
+(confirming the fail-closed exit on an empty `verdicts/` directory until then), and runs the unit test suite on every
+push and pull request.
 
 These are structural checks only. They do not run Lean, verify sources or links, compare mathematical
 statements, or establish that a person reviewed a verdict. A passing check does not change any result's status.
